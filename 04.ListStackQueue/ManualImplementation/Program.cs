@@ -78,6 +78,59 @@ class Queue<T>
     }
 }
 
+class DEQ<T>
+{
+    private T[] deq;
+
+    public DEQ(T[] deq)
+    {
+        this.deq = deq;
+    }
+
+    public void AddToEnd(T item)
+    {
+        deq = deq.Append(item).ToArray();
+    }
+    
+    public void AddToStart(T item)
+    {
+        deq = deq.Prepend(item).ToArray();
+    }
+
+    public T RemoveFirst()
+    {
+        if (deq.Length == 0)
+        {
+            throw new Exception("DEQ is empty");
+        }
+        
+        T first = deq[0];
+        T[] result = deq.Skip(1).ToArray();
+        deq = result;
+        
+        return first;
+    }
+
+    public T RemoveLast()
+    {
+        if (deq.Length == 0)
+        {
+            throw new Exception("DEQ is empty");
+        }
+        
+        T last = deq[deq.Length - 1];
+        T[] result = deq.SkipLast(1).ToArray();
+        deq = result;
+        
+        return last;
+    }
+
+    public bool isEmpty()
+    {
+        return deq.Length == 0;
+    }
+}
+
 class Program
 {
     static void Main(string[] args)
@@ -96,5 +149,13 @@ class Program
         queue.Put(6);
         Console.WriteLine(queue.Get());
         Console.WriteLine(queue.isEmpty());
+
+        Console.WriteLine("\nDEQ:");
+        DEQ<int> deq = new DEQ<int>([1, 2, 4]);
+        deq.AddToEnd(5);
+        deq.AddToEnd(6);
+        Console.WriteLine(deq.RemoveFirst());
+        Console.WriteLine(deq.RemoveLast());
+        Console.WriteLine(deq.isEmpty());
     }
 }
