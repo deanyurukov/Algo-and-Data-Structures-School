@@ -29,9 +29,10 @@ class Node<T>
         this.next = nodeToInsert;
     }
 
-    public void InsertBefore(Node<T> nodeToInsert)
+    public Node<T> InsertBefore(Node<T> nodeToInsert)
     {
-        
+        Node<T> newNode = new Node<T>(nodeToInsert.info, this.next);
+        return newNode;
     }
 
     public void Print()
@@ -58,9 +59,7 @@ class Program
         root = node1;
         
         root.InsertAfter(node2);
-        root.InsertBefore(node3);
-        
-        root = node3;
+        root = root.InsertBefore(node3);
         
         root.Print();
     }
