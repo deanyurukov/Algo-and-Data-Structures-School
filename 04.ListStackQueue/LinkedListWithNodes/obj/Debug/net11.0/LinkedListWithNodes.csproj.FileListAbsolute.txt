@@ -1,0 +1,17 @@
+/Users/Dido/New-Desktop/School/Algo-and-Data-Structures/04.ListStackQueue/LinkedListWithNodes/bin/Debug/net11.0/LinkedListWithNodes
+/Users/Dido/New-Desktop/School/Algo-and-Data-Structures/04.ListStackQueue/LinkedListWithNodes/bin/Debug/net11.0/LinkedListWithNodes.deps.json
+/Users/Dido/New-Desktop/School/Algo-and-Data-Structures/04.ListStackQueue/LinkedListWithNodes/bin/Debug/net11.0/LinkedListWithNodes.runtimeconfig.json
+/Users/Dido/New-Desktop/School/Algo-and-Data-Structures/04.ListStackQueue/LinkedListWithNodes/bin/Debug/net11.0/LinkedListWithNodes.runtimeconfig.dev.json
+/Users/Dido/New-Desktop/School/Algo-and-Data-Structures/04.ListStackQueue/LinkedListWithNodes/bin/Debug/net11.0/LinkedListWithNodes.dll
+/Users/Dido/New-Desktop/School/Algo-and-Data-Structures/04.ListStackQueue/LinkedListWithNodes/bin/Debug/net11.0/LinkedListWithNodes.pdb
+/Users/Dido/New-Desktop/School/Algo-and-Data-Structures/04.ListStackQueue/LinkedListWithNodes/obj/Debug/net11.0/LinkedListWithNodes.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Dido/New-Desktop/School/Algo-and-Data-Structures/04.ListStackQueue/LinkedListWithNodes/obj/Debug/net11.0/LinkedListWithNodes.AssemblyInfoInputs.cache
+/Users/Dido/New-Desktop/School/Algo-and-Data-Structures/04.ListStackQueue/LinkedListWithNodes/obj/Debug/net11.0/LinkedListWithNodes.AssemblyInfo.cs
+/Users/Dido/New-Desktop/School/Algo-and-Data-Structures/04.ListStackQueue/LinkedListWithNodes/obj/Debug/net11.0/LinkedListWithNodes.csproj.CoreCompileInputs.cache
+/Users/Dido/New-Desktop/School/Algo-and-Data-Structures/04.ListStackQueue/LinkedListWithNodes/obj/Debug/net11.0/LinkedListWithNodes.sourcelink.json
+/Users/Dido/New-Desktop/School/Algo-and-Data-Structures/04.ListStackQueue/LinkedListWithNodes/obj/Debug/net11.0/LinkedListWithNodes.dll
+/Users/Dido/New-Desktop/School/Algo-and-Data-Structures/04.ListStackQueue/LinkedListWithNodes/obj/Debug/net11.0/refint/LinkedListWithNodes.dll
+/Users/Dido/New-Desktop/School/Algo-and-Data-Structures/04.ListStackQueue/LinkedListWithNodes/obj/Debug/net11.0/LinkedListWithNodes.pdb
+/Users/Dido/New-Desktop/School/Algo-and-Data-Structures/04.ListStackQueue/LinkedListWithNodes/obj/Debug/net11.0/LinkedListWithNodes.genruntimeconfig.cache
+/Users/Dido/New-Desktop/School/Algo-and-Data-Structures/04.ListStackQueue/LinkedListWithNodes/obj/Debug/net11.0/ref/LinkedListWithNodes.dll
+/Users/Dido/New-Desktop/School/Algo-and-Data-Structures/04.ListStackQueue/LinkedListWithNodes/obj/Debug/net11.0/LinkedLi.ED538E21.Up2Date
