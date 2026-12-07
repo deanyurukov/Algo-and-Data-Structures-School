@@ -1,6 +1,6 @@
 ﻿namespace LinkedListWithNodes;
 
-class Node<T>
+class Node<T> where T : IComparable<T>
 {
     public T info;
     public Node<T> next;
@@ -12,26 +12,56 @@ class Node<T>
     }
     
     public Node(T info)
-    { 
+    {
         this.info = info;
         next = null;
     }
 
-    public Node(T info, Node<T> next)
+    public Node<T> Insert(T info)
     {
-        this.info = info;
-        this.next = next;
+        Node<T> node = new Node<T>(info);
+
+        if (this.info.CompareTo(info) >= 0)
+        {
+            node.next = this;
+            return node;
+        }
+
+        Node<T> current = this;
+
+        while (current.next != null && current.next.info.CompareTo(info) < 0)
+        {
+            current = current.next;
+        }
+
+        node.next = current.next;
+        current.next = node;
+
+        return this;
     }
 
-    public void InsertAfter(Node<T> nodeToInsert)
+    public Node<T> Remove(T valueToRemove)
     {
-        nodeToInsert.next = this.next;
-        this.next = nodeToInsert;
-    }
+        Node<T> current = this.next;
+        Node<T> previous = this;
 
-    public void InsertBefore(Node<T> nodeToInsert)
-    {
-        nodeToInsert.next = this;
+        if (this.info.Equals(valueToRemove))
+        {
+            return current;
+        }
+        
+        while (current != null)
+        {
+            if (current.info.Equals(valueToRemove))
+            {
+                previous.next = current.next;
+            }
+            
+            previous = current;
+            current = current.next;
+        }
+        
+        return this;
     }
 
     public void Print()
@@ -51,17 +81,16 @@ class Program
     {
         Node<int> root = new Node<int>();
         
-        Node<int> node1 = new Node<int>(1);
-        Node<int> node2 = new Node<int>(2);
-        Node<int> node3 = new Node<int>(3);
+        Node<int> node1 = new Node<int>(4);
 
         root = node1;
         
-        root.InsertAfter(node2);
-        root.InsertBefore(node3);
+        root = root.Insert(5);
+        root = root.Insert(3);
         
-        root = node3;
+        root.Print();
         
+        root = root.Remove(3);
         root.Print();
     }
 }
